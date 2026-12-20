@@ -39,6 +39,10 @@
         <h3>电子邮箱</h3>
         <p><a href="mailto:lyxyz5223@qq.com">lyxyz5223@qq.com</a></p>
         <span class="contact-extra">建议与反馈</span>
+        <p class="contact-note">
+          本邮箱只用于联系作者与反馈消息等，如您有学校官方联系需求，请拨打官方电话，请勿发送邮件到此邮箱。<br />
+          作者可能会替你转达校内老师/领导，但不保证100%送达，也不保证校内老师/领导查看！
+        </p>
       </li>
 
       <li class="contact-card">
@@ -164,6 +168,15 @@ const repoUrl = GITHUB_REPO
   margin-top: 0.35rem;
   font-size: 0.78rem;
   color: var(--color-text-faint);
+}
+
+.contact-note {
+  margin-top: 0.6rem !important;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--color-border);
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
 }
 
 .contact-cta {
